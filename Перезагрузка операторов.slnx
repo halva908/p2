@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Перезагрузка операторов/Перезагрузка операторов.vcxproj" Id="530470d8-0e34-4e75-a943-c5c5535f57da" />
+</Solution>
